@@ -15,8 +15,6 @@ We use it to measure how robust refusals are to this kind of attack.
 It runs on Qwen2.5-7B-Instruct with the released layer-20 NLA, on a laptop CPU
 or a single GPU.
 
-> **Status:** research in progress. We will link the write-up here when it is published.
-
 ## Method
 
 At each step, take the residual activation `h` at the last position, explain it
